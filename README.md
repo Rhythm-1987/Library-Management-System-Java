@@ -120,14 +120,16 @@ All endpoints are prefixed at `http://localhost:3000`.
 
 Data is stored as JSON files in `backend/data/`. No database setup is required.
 
+The project comes with sample data: 24 members, 30 books and 26 issued copies. All member names and details are made up.
+
 **Sample member record:**
 ```json
 {
   "id": "MEM001",
   "name": "Aarav Deshmukh",
   "addr": "Pune",
-  "issue": "01-03-2026",
-  "expiry": "01-08-2026",
+  "issue": "10-02-2026",
+  "expiry": "10-02-2027",
   "status": "Active",
   "type": "Student",
   "amount": "500"
@@ -141,7 +143,7 @@ Data is stored as JSON files in `backend/data/`. No database setup is required.
   "name": "The Hidden Hindu",
   "author": "Akshat Gupta",
   "rack": "R1-A",
-  "arrival": "26-03-2026",
+  "arrival": "10-02-2026",
   "qty": 4,
   "available": 3
 }
@@ -186,7 +188,7 @@ Dates are stored and displayed as `DD-MM-YYYY`.
 
 ## 📄 License
 
-This project is open-source and available under the MIT License.
+This project is open-source and available under the [MIT License](LICENSE).
 
 ## ✍🏼 Author
 

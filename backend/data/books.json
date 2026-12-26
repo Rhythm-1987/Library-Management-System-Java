@@ -1,11 +1,272 @@
 [
   {
-    "code": "BOOK005",
+    "code": "BOOK001",
     "name": "The Hidden Hindu",
     "author": "Akshat Gupta",
     "rack": "R1-A",
-    "arrival": "26-03-2026",
+    "arrival": "10-02-2026",
     "qty": 4,
+    "available": 3
+  },
+  {
+    "code": "BOOK002",
+    "name": "The Guide",
+    "author": "R. K. Narayan",
+    "rack": "R1-A",
+    "arrival": "10-02-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK003",
+    "name": "Malgudi Days",
+    "author": "R. K. Narayan",
+    "rack": "R1-A",
+    "arrival": "10-02-2026",
+    "qty": 5,
+    "available": 4
+  },
+  {
+    "code": "BOOK004",
+    "name": "The God of Small Things",
+    "author": "Arundhati Roy",
+    "rack": "R1-B",
+    "arrival": "14-02-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK005",
+    "name": "Midnight's Children",
+    "author": "Salman Rushdie",
+    "rack": "R1-B",
+    "arrival": "14-02-2026",
+    "qty": 2,
+    "available": 2
+  },
+  {
+    "code": "BOOK006",
+    "name": "The White Tiger",
+    "author": "Aravind Adiga",
+    "rack": "R1-B",
+    "arrival": "20-02-2026",
+    "qty": 4,
+    "available": 4
+  },
+  {
+    "code": "BOOK007",
+    "name": "Train to Pakistan",
+    "author": "Khushwant Singh",
+    "rack": "R1-C",
+    "arrival": "20-02-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK008",
+    "name": "The Immortals of Meluha",
+    "author": "Amish Tripathi",
+    "rack": "R1-C",
+    "arrival": "01-03-2026",
+    "qty": 6,
+    "available": 4
+  },
+  {
+    "code": "BOOK009",
+    "name": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "rack": "R2-A",
+    "arrival": "01-03-2026",
+    "qty": 5,
+    "available": 4
+  },
+  {
+    "code": "BOOK010",
+    "name": "The Discovery of India",
+    "author": "Jawaharlal Nehru",
+    "rack": "R2-A",
+    "arrival": "05-03-2026",
+    "qty": 2,
+    "available": 2
+  },
+  {
+    "code": "BOOK011",
+    "name": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "rack": "R2-B",
+    "arrival": "12-03-2026",
+    "qty": 4,
+    "available": 2
+  },
+  {
+    "code": "BOOK012",
+    "name": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "rack": "R2-B",
+    "arrival": "12-03-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK013",
+    "name": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "rack": "R2-C",
+    "arrival": "18-03-2026",
+    "qty": 3,
+    "available": 2
+  },
+  {
+    "code": "BOOK014",
+    "name": "The Double Helix",
+    "author": "James D. Watson",
+    "rack": "R2-C",
+    "arrival": "18-03-2026",
+    "qty": 2,
+    "available": 0
+  },
+  {
+    "code": "BOOK015",
+    "name": "The Gene: An Intimate History",
+    "author": "Siddhartha Mukherjee",
+    "rack": "R2-C",
+    "arrival": "25-03-2026",
+    "qty": 3,
+    "available": 2
+  },
+  {
+    "code": "BOOK016",
+    "name": "Silent Spring",
+    "author": "Rachel Carson",
+    "rack": "R2-C",
+    "arrival": "25-03-2026",
+    "qty": 2,
+    "available": 2
+  },
+  {
+    "code": "BOOK017",
+    "name": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "rack": "R3-A",
+    "arrival": "02-04-2026",
+    "qty": 6,
+    "available": 2
+  },
+  {
+    "code": "BOOK018",
+    "name": "Clean Code",
+    "author": "Robert C. Martin",
+    "rack": "R3-A",
+    "arrival": "02-04-2026",
+    "qty": 4,
+    "available": 3
+  },
+  {
+    "code": "BOOK019",
+    "name": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "rack": "R3-A",
+    "arrival": "10-04-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK020",
+    "name": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "rack": "R3-B",
+    "arrival": "10-04-2026",
+    "qty": 3,
+    "available": 2
+  },
+  {
+    "code": "BOOK021",
+    "name": "Python Crash Course",
+    "author": "Eric Matthes",
+    "rack": "R3-B",
+    "arrival": "21-04-2026",
+    "qty": 5,
+    "available": 4
+  },
+  {
+    "code": "BOOK022",
+    "name": "Database System Concepts",
+    "author": "Abraham Silberschatz",
+    "rack": "R3-B",
+    "arrival": "21-04-2026",
+    "qty": 4,
+    "available": 3
+  },
+  {
+    "code": "BOOK023",
+    "name": "Operating System Concepts",
+    "author": "Abraham Silberschatz",
+    "rack": "R3-C",
+    "arrival": "06-05-2026",
+    "qty": 4,
+    "available": 4
+  },
+  {
+    "code": "BOOK024",
+    "name": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "rack": "R4-A",
+    "arrival": "06-05-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK025",
+    "name": "1984",
+    "author": "George Orwell",
+    "rack": "R4-A",
+    "arrival": "15-05-2026",
+    "qty": 5,
+    "available": 4
+  },
+  {
+    "code": "BOOK026",
+    "name": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "rack": "R4-A",
+    "arrival": "15-05-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK027",
+    "name": "The Alchemist",
+    "author": "Paulo Coelho",
+    "rack": "R4-B",
+    "arrival": "01-06-2026",
+    "qty": 6,
+    "available": 3
+  },
+  {
+    "code": "BOOK028",
+    "name": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "rack": "R4-B",
+    "arrival": "01-06-2026",
+    "qty": 3,
+    "available": 3
+  },
+  {
+    "code": "BOOK029",
+    "name": "Atomic Habits",
+    "author": "James Clear",
+    "rack": "R4-C",
+    "arrival": "12-06-2026",
+    "qty": 5,
+    "available": 2
+  },
+  {
+    "code": "BOOK030",
+    "name": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "rack": "R4-C",
+    "arrival": "12-06-2026",
+    "qty": 3,
     "available": 3
   }
 ]

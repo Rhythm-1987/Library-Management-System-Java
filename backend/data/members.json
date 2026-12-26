@@ -1,22 +1,242 @@
 [
   {
-    "id": "MEM006",
+    "id": "MEM001",
+    "name": "Aarav Deshmukh",
+    "addr": "Pune",
+    "issue": "10-02-2026",
+    "expiry": "10-02-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "500"
+  },
+  {
+    "id": "MEM002",
     "name": "Meera Krishnan",
     "addr": "Chennai",
-    "issue": "18-03-2026",
-    "expiry": "08-05-2026",
+    "issue": "15-02-2026",
+    "expiry": "15-01-2027",
+    "status": "Active",
+    "type": "Faculty",
+    "amount": "500"
+  },
+  {
+    "id": "MEM003",
+    "name": "Kabir Malhotra",
+    "addr": "Chandigarh",
+    "issue": "01-03-2026",
+    "expiry": "01-03-2027",
     "status": "Active",
     "type": "Student",
     "amount": "300"
   },
   {
-    "id": "MEM001",
-    "name": "Aarav Deshmukh",
-    "addr": "Pune",
-    "issue": "01-03-2026",
-    "expiry": "01-08-2026",
+    "id": "MEM004",
+    "name": "Ananya Banerjee",
+    "addr": "Kolkata",
+    "issue": "12-03-2026",
+    "expiry": "12-03-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
+  },
+  {
+    "id": "MEM005",
+    "name": "Rohan Fernandes",
+    "addr": "Panaji",
+    "issue": "20-03-2026",
+    "expiry": "20-09-2026",
+    "status": "Inactive",
+    "type": "External Member",
+    "amount": "100"
+  },
+  {
+    "id": "MEM006",
+    "name": "Ishita Saxena",
+    "addr": "Lucknow",
+    "issue": "05-04-2026",
+    "expiry": "05-01-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
+  },
+  {
+    "id": "MEM007",
+    "name": "Vikram Rathore",
+    "addr": "Udaipur",
+    "issue": "11-04-2026",
+    "expiry": "11-04-2027",
+    "status": "Blocked",
+    "type": "Student",
+    "amount": "100"
+  },
+  {
+    "id": "MEM008",
+    "name": "Nandini Hegde",
+    "addr": "Mysuru",
+    "issue": "22-04-2026",
+    "expiry": "22-04-2027",
+    "status": "Active",
+    "type": "Faculty",
+    "amount": "500"
+  },
+  {
+    "id": "MEM009",
+    "name": "Farhan Qureshi",
+    "addr": "Hyderabad",
+    "issue": "03-05-2026",
+    "expiry": "03-05-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
+  },
+  {
+    "id": "MEM010",
+    "name": "Tara Joseph",
+    "addr": "Kochi",
+    "issue": "18-05-2026",
+    "expiry": "18-01-2027",
+    "status": "Active",
+    "type": "External Member",
+    "amount": "100"
+  },
+  {
+    "id": "MEM011",
+    "name": "Dev Chatterjee",
+    "addr": "Siliguri",
+    "issue": "01-06-2026",
+    "expiry": "01-06-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
+  },
+  {
+    "id": "MEM012",
+    "name": "Simran Bedi",
+    "addr": "Amritsar",
+    "issue": "14-06-2026",
+    "expiry": "14-06-2027",
     "status": "Active",
     "type": "Student",
     "amount": "500"
+  },
+  {
+    "id": "MEM013",
+    "name": "Arjun Reddy",
+    "addr": "Visakhapatnam",
+    "issue": "25-06-2026",
+    "expiry": "25-10-2026",
+    "status": "Inactive",
+    "type": "Student",
+    "amount": "100"
+  },
+  {
+    "id": "MEM014",
+    "name": "Pooja Kulkarni",
+    "addr": "Nashik",
+    "issue": "02-07-2026",
+    "expiry": "02-07-2027",
+    "status": "Active",
+    "type": "Faculty",
+    "amount": "500"
+  },
+  {
+    "id": "MEM015",
+    "name": "Manav Tripathi",
+    "addr": "Varanasi",
+    "issue": "15-07-2026",
+    "expiry": "15-07-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
+  },
+  {
+    "id": "MEM016",
+    "name": "Leela Menon",
+    "addr": "Thrissur",
+    "issue": "28-07-2026",
+    "expiry": "28-07-2027",
+    "status": "Active",
+    "type": "External Member",
+    "amount": "300"
+  },
+  {
+    "id": "MEM017",
+    "name": "Yash Chauhan",
+    "addr": "Dehradun",
+    "issue": "06-08-2026",
+    "expiry": "06-02-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "100"
+  },
+  {
+    "id": "MEM018",
+    "name": "Zoya Sheikh",
+    "addr": "Bhopal",
+    "issue": "19-08-2026",
+    "expiry": "19-08-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
+  },
+  {
+    "id": "MEM019",
+    "name": "Aditya Nambiar",
+    "addr": "Kozhikode",
+    "issue": "01-09-2026",
+    "expiry": "01-09-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "500"
+  },
+  {
+    "id": "MEM020",
+    "name": "Kavya Iyer",
+    "addr": "Coimbatore",
+    "issue": "12-09-2026",
+    "expiry": "12-01-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "100"
+  },
+  {
+    "id": "MEM021",
+    "name": "Harsh Agarwal",
+    "addr": "Kanpur",
+    "issue": "24-09-2026",
+    "expiry": "24-09-2027",
+    "status": "Blocked",
+    "type": "External Member",
+    "amount": "100"
+  },
+  {
+    "id": "MEM022",
+    "name": "Diya Sengupta",
+    "addr": "Guwahati",
+    "issue": "05-10-2026",
+    "expiry": "05-10-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
+  },
+  {
+    "id": "MEM023",
+    "name": "Nikhil Joshi",
+    "addr": "Nagpur",
+    "issue": "16-10-2026",
+    "expiry": "16-10-2027",
+    "status": "Active",
+    "type": "Faculty",
+    "amount": "500"
+  },
+  {
+    "id": "MEM024",
+    "name": "Riya Thomas",
+    "addr": "Bengaluru",
+    "issue": "02-11-2026",
+    "expiry": "02-11-2027",
+    "status": "Active",
+    "type": "Student",
+    "amount": "300"
   }
 ]
