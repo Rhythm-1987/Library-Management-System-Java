@@ -8,7 +8,7 @@ app.use(cors());
 app.use(express.json());
 
 // ── Serve all HTML/CSS/JS from the frontend folder ──────────────────────────
-app.use(express.static(path.join(__dirname, "frontend")));
+app.use(express.static(path.join(__dirname, "../frontend")));
 
 // ── API Routes ───────────────────────────────────────────────────────────────
 app.use("/members", require("./routes/members"));

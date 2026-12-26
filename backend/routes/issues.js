@@ -94,9 +94,10 @@ router.post("/", (req, res) => {
   const book = books.find((b) => b.code === bookCode);
   if (!book) return res.status(404).json({ error: "Book code not found." });
 
-  // BUG FIX: parseInt(book.available) ?? ... uses ?? which does NOT catch NaN;
-  // use || instead so NaN falls back correctly
-  const avail = parseInt(book.available) || parseInt(book.qty) || 0;
+  // Fall back to qty only when available is missing: 0 is a real value and
+  // must not be replaced, or a book with no copies left could still be issued.
+  const stored = parseInt(book.available);
+  const avail = Number.isNaN(stored) ? parseInt(book.qty) || 0 : stored;
   if (avail < 1) return res.status(400).json({ error: "No copies available." });
 
   // Check not already issued to this member

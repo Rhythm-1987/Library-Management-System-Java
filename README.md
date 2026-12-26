@@ -37,7 +37,6 @@ A full-stack digital library portal for managing members, books, issue/return tr
     ├── server.js            # Express entry point
     ├── package.json
     ├── package-lock.json
-    ├── node_modules/
     ├── routes/
     │   ├── members.js       # CRUD for members
     │   ├── books.js         # CRUD for books
@@ -60,8 +59,8 @@ A full-stack digital library portal for managing members, books, issue/return tr
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/library-management-system.git
-cd library-management-system
+git clone https://github.com/Rhythm-1987/Library-Management-System-Java.git
+cd Library-Management-System-Java
 
 # 2. Install backend dependencies
 cd backend

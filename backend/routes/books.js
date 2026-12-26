@@ -43,9 +43,13 @@ router.put("/:code", (req, res) => {
   if (idx === -1) return res.status(404).json({ error: "Book not found." });
 
   const oldQty = parseInt(books[idx].qty) || 0;
-  const newQty = parseInt(req.body.qty) || oldQty;
-  // BUG FIX: parseInt(x) ?? y does not catch NaN; use || so NaN falls back correctly
-  const oldAvail = parseInt(books[idx].available) || oldQty;
+  // Fall back only when the value is missing or invalid: 0 is a real value.
+  const orElse = (value, fallback) => {
+    const n = parseInt(value);
+    return Number.isNaN(n) ? fallback : n;
+  };
+  const newQty = orElse(req.body.qty, oldQty);
+  const oldAvail = orElse(books[idx].available, oldQty);
   const diff = newQty - oldQty;
 
   books[idx] = {
