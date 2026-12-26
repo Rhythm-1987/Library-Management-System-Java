@@ -18,7 +18,8 @@ function parseDate(str) {
   if (!str) return null;
   const p = str.split("-");
   if (p.length !== 3) return null;
-  return new Date(`${p[2]}-${p[1]}-${p[0]}`);
+  // Local midnight, so it compares cleanly with today()
+  return new Date(p[2], p[1] - 1, p[0]);
 }
 
 function toInputDate(str) {
@@ -705,7 +706,7 @@ async function loadReports() {
       : overdueList
           .map((i) => {
             const d = parseDate(i.returnDate);
-            const daysLate = Math.floor((now - d) / 86400000);
+            const daysLate = Math.round((now - d) / 86400000);
             // BUG FIX: added overdue-row class so styling is applied in reports too
             return `<tr class="overdue-row">
             <td>${i.mid}</td>
@@ -730,7 +731,7 @@ async function loadReports() {
       ? `<tr><td colspan="4" style="text-align:center;color:#64748b;padding:16px">No memberships expiring in 30 days.</td></tr>`
       : expiring
           .map((m) => {
-            const daysLeft = Math.floor((parseDate(m.expiry) - now) / 86400000);
+            const daysLeft = Math.round((parseDate(m.expiry) - now) / 86400000);
             return `<tr><td>${m.id}</td><td>${m.name}</td><td>${m.expiry}</td><td>${daysLeft} day(s)</td></tr>`;
           })
           .join("");
